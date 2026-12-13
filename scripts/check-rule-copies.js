@@ -37,37 +37,18 @@ for (const [relPath, normalize] of copies) {
   }
 }
 
-// SKILL.md is the runtime source of truth and is longer than the compact body,
-// so it cannot be byte-compared. ponytail: canary, not full equality. Assert the
-// load-bearing rules survive verbatim in both the source and AGENTS.md. Changing
-// a rule's wording trips this, which is the reminder to propagate it everywhere.
-// Upgrade path: generate the copies from SKILL.md if this ever misses a real drift.
+// Compare the complete shared body. Wording may evolve without losing protections.
 const INVARIANTS = [
-  'in this codebase',                      // ladder rung: reuse what already exists (#217)
-  'grep every caller',                     // root-cause bug fix (#245)
-  'never about the change itself',         // scope: callers, tests and fixtures the change breaks
-  'shortcut: <the limit>, <when to upgrade>',   // shortcut marker comment
-  'correct on edge cases',                 // robust-variant rule
-  'Lazy code without its check is unfinished', // test reflex
-  // the "never cut" carve-outs: pin each so a reword in either file can't silently drop one.
-  'validation at trust boundaries',
-  'prevents data loss',
-  'security',
-  'accessibility',
-  'Simplicity limits the diff, not the understanding', // personal fork: minimal steps stay on the route to the end state
-  'Prefer the smallest diff among solutions that preserve correctness, clear ownership and testability',
+  'validation at trust boundaries', 'prevents data loss', 'security', 'accessibility',
+  'the calibration real hardware needs', 'anything the user asked for',
 ];
-
 const skill = read('skills/ponytail/SKILL.md');
 const sources = [['skills/ponytail/SKILL.md', skill], ['AGENTS.md', agents]];
-const structure = canonical.match(/## When structure needs a decision\n[\s\S]*?(?=\n## The smallest complete change)/)[0].trim();
+const shared = canonical.slice(canonical.indexOf('## Before you write'));
 for (const mode of ['lite', 'full', 'ultra']) {
-  for (const [label, text] of [
-    ['runtime', getPonytailInstructions(mode)],
-    ['fallback', getFallbackInstructions(mode)],
-  ]) {
-    if (!text.includes(structure) || text.includes('The shortest working diff wins')) {
-      console.error(`${label} ${mode} lost the structure decision or retained the old diff priority`);
+  for (const [label, text] of [['runtime', getPonytailInstructions(mode)], ['fallback', getFallbackInstructions(mode)]]) {
+    if (!text.includes(shared) || !text.includes(canonical.split('\n\n')[1])) {
+      console.error(`${label} ${mode} differs from shared rules`);
       failed = true;
     }
     sources.push([`${label} ${mode}`, text]);

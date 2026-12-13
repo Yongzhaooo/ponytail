@@ -115,7 +115,8 @@ print(json.dumps({'ctx': ctx}))
   const { ctx } = JSON.parse(output);
 
   assert.match(ctx, /PONYTAIL MODE ACTIVE — level: ultra/);
-  assert.match(ctx, /The best\s+code is the code never written/);
+  const rule = fs.readFileSync(path.join(root, 'skills/ponytail/SKILL.md'), 'utf8').split(/\r?\n/).find(line => line.startsWith('You are a lazy senior'));
+  assert.ok(rule && ctx.includes(rule));
   assert.match(ctx, /ultra/i);
   assert.doesNotMatch(ctx, /^---/);
   assert.doesNotMatch(ctx, /\|\s*\*\*Lite\*\*/i);

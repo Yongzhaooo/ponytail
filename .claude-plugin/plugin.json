@@ -1,7 +1,7 @@
 {
   "name": "ponytail",
-  "version": "5.2.0+personal.20261021",
-  "description": "Lazy senior dev mode for coding changes: the smallest complete change, with the intended end state in view.",
+  "version": "5.2.0+personal.20261213",
+  "description": "Lazy senior dev mode for coding changes: choose a maintainable solution and verify its behavior.",
   "author": {
     "name": "Dietrich Gebert",
     "url": "https://github.com/DietrichGebert"

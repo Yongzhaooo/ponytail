@@ -34,7 +34,7 @@ const GEMINI_AUTO_HOOKS = 'hooks/hooks.json';
 const RULE_INVARIANTS = [
   'lazy senior',
   'validation at trust boundaries',
-  'shortcut: <the limit>, <when to upgrade>',
+  'accessibility',
 ];
 
 function read(relPath) {

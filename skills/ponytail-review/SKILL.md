@@ -22,7 +22,7 @@ This is a report the user asked for, so give it in full.
   the functions it calls, the tests, the README.
 - Trace the real flow: where data comes in, what is stored, what goes out.
 - A change can break code it does not touch. When a signature, return value
-  or behavior changes, grep every caller.
+  or behavior changes, trace affected consumers, including indirect calls.
 - Find the expected load in the repo (README, deploy config): one person
   running a script, or many users and processes at once. Judge scale against
   that, and say which load you assumed.

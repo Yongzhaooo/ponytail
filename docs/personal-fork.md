@@ -4,12 +4,18 @@ Source: https://github.com/Yongzhaooo/ponytail (branch `personal/v5`)
 
 Upstream: https://github.com/DietrichGebert/ponytail
 
-Baseline: upstream `2961b52` (v5.2.0). Personal version: `5.2.0+personal.20261021`.
+Baseline: upstream `2961b52` (v5.2.0). Personal version: `5.2.0+personal.20261213`.
 The MIT license and upstream author attribution are retained. The previous
 4.9.0-based branch `codex/conditional-simplification` is kept for history.
 
 The fork owns behavior. MyAgents owns the immutable revision, installation
 relationships and local deployment record.
+
+## December update
+
+The fork retains session resume, scope decisions and all protections. It compares engineering outcomes before simplifying. Routine replies have no mandatory footer. Hook fallback loads the packaged static rules. Cross-host checks compare the complete shared policy and independently protect the safety clauses.
+
+Selected from v5.4.0: Windows launchers (1cd09b4), input decoding (ebd8654), interrupted and invalid settings saves (596f168, c24a605) and mode validation (f8fbfb1). Band and automated PR handling remain outside this build.
 
 ## Kept from upstream v5
 
@@ -22,11 +28,10 @@ codebase map (`PONYTAIL_MAP=0` disables it); hook, OpenCode and uninstall fixes.
 
 - Rules govern code changes; ordinary questions, prose and translation do not
   start a coding workflow. The skill description says the same.
-- Simplicity limits the diff, not the understanding: cross-module, multi-stage,
-  interface, data-model or deployment work knows the intended end state first and
-  keeps each change on its path. `scripts/check-rule-copies.js` pins this rule.
-- Diff size is a preference among solutions that preserve correctness, ownership
-  and testability. An entry-point class does not own every new feature by default.
+- For cross-module work, establish the target behavior first. Compare actual
+  outcomes before simplifying. The copy check compares the shared body.
+- Prefer simplicity when correctness, ownership, maintainability and the cost
+  of recovery are comparable. An entry-point class does not own every new feature by default.
 - A bounded extraction needed for the current task proceeds within agreed scope.
   Concrete state-lifetime, repeated-decision or verification problems can instead
   warrant a user decision when the refactor materially expands scope, changes a
