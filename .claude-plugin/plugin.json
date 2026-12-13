@@ -1,6 +1,6 @@
 {
   "name": "ponytail",
-  "version": "5.2.0+personal.20261213",
+  "version": "5.2.0+personal.20261213.1",
   "description": "Lazy senior dev mode for coding changes: choose a maintainable solution and verify its behavior.",
   "author": {
     "name": "Dietrich Gebert",

@@ -4,7 +4,7 @@ Source: https://github.com/Yongzhaooo/ponytail (branch `personal/v5`)
 
 Upstream: https://github.com/DietrichGebert/ponytail
 
-Baseline: upstream `2961b52` (v5.2.0). Personal version: `5.2.0+personal.20261213`.
+Baseline: upstream `2961b52` (v5.2.0). Personal version: `5.2.0+personal.20261213.1`.
 The MIT license and upstream author attribution are retained. The previous
 4.9.0-based branch `codex/conditional-simplification` is kept for history.
 

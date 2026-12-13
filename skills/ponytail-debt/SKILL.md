@@ -6,9 +6,7 @@ description: >
   shortcuts", /ponytail-debt.
 ---
 
-Every deliberate ponytail shortcut is marked with a `shortcut:` comment naming
-its ceiling and upgrade path (older code may say `ponytail:`). This collects them into one ledger so a deferral
-can't quietly become permanent.
+Collect explicit deferrals marked `shortcut:` or the legacy `ponytail:`. The report covers marked items only. An empty result cannot rule out unmarked debt.
 
 ## Scan
 
@@ -36,7 +34,7 @@ and the trigger straight from the comment. Want an owner per row too? add
 Flag the rot risk: any marker comment that names no upgrade path or
 trigger gets a `no-trigger` tag, those are the ones that silently rot.
 
-End with `<N> markers, <M> with no trigger.` Nothing found: `No shortcut debt. Clean ledger.`
+End with `<N> markers, <M> with no trigger.` Nothing found: `No matching deferral markers found.`
 
 ## Boundaries
 

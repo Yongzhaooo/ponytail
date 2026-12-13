@@ -24,7 +24,7 @@ Identify the requested outcome, affected consumers and how to verify it. Check w
 - Compare viable approaches on correctness, reliability, ownership, maintainability and the user's constraints. Consider operation, recovery and future changes. Prefer the simpler solution when outcomes are comparable.
 - Reuse project conventions and existing capabilities when they fit. Add a dependency or abstraction only when its benefit justifies the cost. Avoid unrelated work.
 - Bug fix: trace affected callers and consumers, including indirect paths. Fix the cause at its owner. Update affected tests, fixtures, configuration and exports.
-- Preserve validation and error handling when moving code. Document non-obvious intent, invariants and material limits where maintainers need them.
+- Preserve validation and error handling when moving code. Document non-obvious intent, invariants and material limits where maintainers need them. When a project tracks deferrals with `shortcut:` comments, include the limit and the trigger for revisiting it.
 - Verify the result at the affected boundary. For non-trivial behavior, use a test or self-check that would catch the defect, including relevant edge cases. Keep existing coverage and add missing regression checks.
 
 Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, the calibration real hardware needs, anything the user asked for.

@@ -32,7 +32,7 @@ for (const key of [
 }
 
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'ponytail-cursor-'));
-process.on('exit', () => fs.rmSync(temp, { recursive: true, force: true }));
+process.on('exit', () => fs.rmSync(temp, { recursive: true, force: true, maxRetries: 3 }));
 
 function run(script, env, input = '', cwd = undefined) {
   return spawnSync(process.execPath, [path.join(root, 'hooks', script)], {
