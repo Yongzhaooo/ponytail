@@ -4,7 +4,7 @@ Source: https://github.com/Yongzhaooo/ponytail (branch `personal/v5`)
 
 Upstream: https://github.com/DietrichGebert/ponytail
 
-Baseline: upstream `2961b52` (v5.2.0). Personal version: `5.2.0+personal.20261213.1`.
+Baseline: upstream `2961b52` (v5.2.0). Personal version: `5.2.0+personal.20261214.1`.
 The MIT license and upstream author attribution are retained. The previous
 4.9.0-based branch `codex/conditional-simplification` is kept for history.
 
@@ -13,7 +13,7 @@ relationships and local deployment record.
 
 ## December update
 
-The fork retains session resume, scope decisions and all protections. It compares engineering outcomes before simplifying. Routine replies have no mandatory footer. Hook fallback loads the packaged static rules. Cross-host checks compare the complete shared policy and independently protect the safety clauses.
+The fork retains session resume, scope decisions and all protections. Implementation, review and audit compare the cost of a patch with repairing its owner. The first increment preserves the full outcome. Routine replies have no mandatory footer. Hook fallback loads the packaged static rules. Cross-host checks compare the complete shared policy and independently protect the safety clauses.
 
 Selected from v5.4.0: Windows launchers (1cd09b4), input decoding (ebd8654), interrupted and invalid settings saves (596f168, c24a605) and mode validation (f8fbfb1). Band and automated PR handling remain outside this build.
 

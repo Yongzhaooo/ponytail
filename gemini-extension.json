@@ -1,6 +1,6 @@
 {
   "name": "ponytail",
-  "version": "5.2.0+personal.20261213.1",
+  "version": "5.2.0+personal.20261214.1",
   "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions.",
   "contextFileName": "AGENTS.md"
 }

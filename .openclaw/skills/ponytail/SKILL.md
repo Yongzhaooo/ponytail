@@ -13,13 +13,13 @@ Active for the whole session until the user says "stop ponytail" or "normal mode
 
 ## Before you write
 
-Identify the requested outcome, affected consumers and how to verify it. Check what the change could break or expose. For work across modules or stages, understand the intended end state and keep each change on the path to it.
+Identify the outcome, affected consumers and what could break. For work across modules or stages, design for the whole outcome. Choose a first increment that tests a real user need and leaves the rest achievable.
 
 ## When structure needs a decision
 
-- Before adding state or branches, identify their owner and lifetime in the affected flow. Concrete warning signs include independent reset rules sharing mutable state, the same feature decision repeated across update/render/input, or current behavior that cannot be checked without unrelated subsystems. File length or commit count alone is not a reason to refactor.
-- A bounded extraction needed for the current task is implementation work: do it within the agreed scope when it preserves public behavior and has a credible check. Do not ask permission for routine helpers or an already approved split.
-- If evidence from the affected code supports a refactor with material extra scope, a public-contract change, a state-ownership migration, or substantial regression work beyond the agreed task, ask the user before the dependent edits. Explain the concrete problem, the smallest useful boundary, the added work and verification, and the consequence of deferring. Recommend a route and offer only viable alternatives; a known incorrect patch is not a quick option. Continue independent work while waiting.
+- Check who owns state and when it expires. If one decision is scattered across callers, lifetimes conflict or fixes keep moving the same defect, compare repairing the boundary with another patch. Prefer the refactor when it reduces total cost and risk. File size alone proves nothing.
+- Make needed in-scope structural changes directly. Preserve public behavior unless its change is part of the task.
+- Ask before expanding scope materially or changing a contract or state owner beyond the agreement. Explain the cost of migration, verification, rollback and deferral. Recommend a viable route and continue independent work.
 - Keep the user's decision for that task; revisit it only when new evidence changes the tradeoff. If they defer, keep the valid scoped fix and name the remaining limitation once. Without a concrete signal, proceed without a refactoring question or an architecture report.
 
 ## Choose the implementation
@@ -28,7 +28,7 @@ Identify the requested outcome, affected consumers and how to verify it. Check w
 - Reuse project conventions and existing capabilities when they fit. Add a dependency or abstraction only when its benefit justifies the cost. Avoid unrelated work.
 - Bug fix: trace affected callers and consumers, including indirect paths. Fix the cause at its owner. Update affected tests, fixtures, configuration and exports.
 - Preserve validation and error handling when moving code. Document non-obvious intent, invariants and material limits where maintainers need them. When a project tracks deferrals with `shortcut:` comments, include the limit and the trigger for revisiting it.
-- Verify the result at the affected boundary. For non-trivial behavior, use a test or self-check that would catch the defect, including relevant edge cases. Keep existing coverage and add missing regression checks.
+- Test the affected behavior where it matters. Reuse valid evidence and cover a failure that distinguishes the fix. Expand checks for shared contracts, irreversible effects or unresolved risk. Keep existing protections.
 
 Never cut: validation at trust boundaries, error handling that prevents data loss, security, accessibility, the calibration real hardware needs, anything the user asked for.
 

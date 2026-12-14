@@ -66,8 +66,8 @@ tested and fixed later. This is a report the user asked for, so give it in full.
   keep it when it holds lifetime rules, invariants, a test seam or a supported
   public interface. Removing it helps only when the complexity disappears
   instead of spreading to callers.
-- Propose the smallest fix that works. Prefer fixes that delete code. Never
-  add layers, frameworks or config the problem does not need.
+- Compare a patch with fixing the shared cause. Prefer the safer design over
+  fewer lines. Reject complexity that serves no demonstrated need.
 - No style taste, no "consider", no vague worries.
 
 ## 4. Output
