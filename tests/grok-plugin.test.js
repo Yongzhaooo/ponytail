@@ -11,7 +11,7 @@ const root = path.join(__dirname, '..');
 
 test('Grok manifest is a skill-only adapter with no lifecycle hooks', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'plugin.json'), 'utf8'));
-  assert.equal(manifest.name, 'ponytail');
+  assert.equal(manifest.name, 'yponytail');
   assert.equal(manifest.hooks, undefined);
   assert.equal(manifest.mcpServers, undefined);
   assert.ok(!fs.existsSync(path.join(root, 'hooks', 'hooks.json')));
@@ -27,7 +27,7 @@ test('Ponytail skill describes every coding task for Grok auto-invocation', () =
 
 test('Grok marketplace resolves a subdirectory with the same skills as direct installation', () => {
   const catalog = JSON.parse(fs.readFileSync(path.join(root, '.grok-plugin', 'marketplace.json'), 'utf8'));
-  const entry = catalog.plugins.find((plugin) => plugin.name === 'ponytail');
+  const entry = catalog.plugins.find((plugin) => plugin.name === 'yponytail');
   const pluginRoot = path.resolve(root, entry.source);
   // Grok rejects a marketplace source of "./", even though direct installation works.
   assert.notEqual(pluginRoot, root, 'marketplace source must name a subdirectory');

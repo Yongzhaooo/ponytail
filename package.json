@@ -1,20 +1,20 @@
 {
-  "name": "@dietrichgebert/ponytail",
-  "version": "5.2.0+personal.20261214.1",
+  "name": "@yongzhaooo/yponytail",
+  "version": "1.0.0",
   "description": "Lazy senior dev mode for AI agents. Choose maintainable designs and verify behavior.",
   "keywords": ["opencode-plugin", "opencode", "ponytail", "pi-package", "pi", "skills", "qoder"],
   "license": "MIT",
   "author": {
-    "name": "Dietrich Gebert",
-    "url": "https://github.com/DietrichGebert"
+    "name": "Yongzhao",
+    "url": "https://github.com/Yongzhaooo"
   },
-  "homepage": "https://github.com/DietrichGebert/ponytail",
+  "homepage": "https://github.com/Yongzhaooo/yponytail",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DietrichGebert/ponytail.git"
+    "url": "git+https://github.com/Yongzhaooo/yponytail.git"
   },
   "bugs": {
-    "url": "https://github.com/DietrichGebert/ponytail/issues"
+    "url": "https://github.com/Yongzhaooo/yponytail/issues"
   },
   "main": "./.opencode/plugins/ponytail.mjs",
   "exports": {

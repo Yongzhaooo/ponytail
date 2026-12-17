@@ -1,12 +1,36 @@
-# Personal Ponytail fork
+# yponytail (personal Ponytail fork)
 
-Source: https://github.com/Yongzhaooo/ponytail (branch `personal/v5`)
+Source: https://github.com/Yongzhaooo/yponytail (branch `personal/v5`)
 
 Upstream: https://github.com/DietrichGebert/ponytail
 
-Baseline: upstream `2961b52` (v5.2.0). Personal version: `5.2.0+personal.20261214.1`.
+Baseline: upstream `2961b52` (v5.2.0), reviewed through `09c434ab73ca43761c5d8b0c5d341926c2fba710`
+plus the v5.4.0 picks below. Personal version: `1.0.0`, numbered independently of upstream.
 The MIT license and upstream author attribution are retained. The previous
 4.9.0-based branch `codex/conditional-simplification` is kept for history.
+
+## Identity
+
+The fork is named `yponytail` so agents and hosts stop confusing it with upstream.
+
+| Surface | Old | New |
+| --- | --- | --- |
+| Plugin / extension name (all host manifests, `plugin.yaml`, OpenCode `id`) | `ponytail` | `yponytail` |
+| Marketplace name | `ponytail` | `yponytail` |
+| Install selector | `ponytail@ponytail` | `yponytail@yponytail` |
+| npm package | `@dietrichgebert/ponytail` | `@yongzhaooo/yponytail` |
+| Repository | `Yongzhaooo/ponytail` (upstream: `DietrichGebert/ponytail`) | `Yongzhaooo/yponytail` |
+
+Unchanged on purpose: skill directories and `name:` fields, slash commands
+(`/ponytail`, `/ponytail-review`, ...), mode flag and config paths
+(`.ponytail-active`, `~/.config/ponytail/`), hook script filenames, and the
+Hermes skill namespace registered by `__init__.py`. [INFERENCE] Hosts that
+namespace skills by plugin name (Devin, Goose, Claude Code plugin skills) now show
+`/yponytail:ponytail-review` instead of `/ponytail:ponytail-review`; the plain
+skill names still resolve. The pi-package keeps the dev-only
+`pi-extension/package.json` name. OpenClaw skills are regenerated with
+`node scripts/build-openclaw-skills.js`. Existing installs of `ponytail@ponytail`
+must be removed and `yponytail@yponytail` installed; keep only one enabled.
 
 The fork owns behavior. MyAgents owns the immutable revision, installation
 relationships and local deployment record.

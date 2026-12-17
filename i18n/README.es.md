@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars" alt="Stars">
-  <img src="https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release" alt="Release">
-  <img src="https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm" alt="npm">
+  <img src="https://img.shields.io/github/stars/Yongzhaooo/yponytail?style=flat-square&color=111111&label=stars" alt="Stars">
+  <img src="https://img.shields.io/github/v/release/Yongzhaooo/yponytail?style=flat-square&color=111111&label=release" alt="Release">
+  <img src="https://img.shields.io/npm/v/@yongzhaooo/yponytail?style=flat-square&color=111111&label=npm" alt="npm">
   <img src="https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square" alt="Works with 20 agents">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license">
 </p>
@@ -128,17 +128,17 @@ Ponytail es un solo prompt: [`skills/ponytail/SKILL.md`](../skills/ponytail/SKIL
 **Claude Code**, como dos prompts separados:
 
 ```
-/plugin marketplace add DietrichGebert/ponytail
+/plugin marketplace add Yongzhaooo/yponytail
 ```
 ```
-/plugin install ponytail@ponytail
+/plugin install yponytail@yponytail
 ```
 
 **Codex:**
 
 ```bash
-codex plugin marketplace add DietrichGebert/ponytail
-codex plugin add ponytail@ponytail
+codex plugin marketplace add Yongzhaooo/yponytail
+codex plugin add yponytail@yponytail
 ```
 
 Después abre `/hooks` en Codex, confía en sus dos hooks de ciclo de vida y empieza un hilo nuevo.
@@ -149,7 +149,7 @@ Eso era todo. Estaría orgulloso. No lo va a decir.
 
 Activo en cada sesión, con un puñado de comandos (ver [Comandos](#commands)). `/ponytail ultra` existe para cuando el código te ha ofendido personalmente. El texto de inicio y de cambio de modo muestra el modo actual.
 
-Instala ponytail solo desde `DietrichGebert/ponytail` en GitHub o `@dietrichgebert/ponytail` en npm. Nunca incluye archivos `.exe` ni `.dll`; una copia que los incluya no es mía.
+Instala ponytail solo desde `Yongzhaooo/yponytail` en GitHub o `@yongzhaooo/yponytail` en npm. Nunca incluye archivos `.exe` ni `.dll`; una copia que los incluya no es mía.
 
 <a id="commands"></a>
 ## Comandos
@@ -201,8 +201,8 @@ Sabes perfectamente por qué.
 
 <a href="https://www.star-history.com/dietrichgebert/ponytail#history">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Yongzhaooo/yponytail&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Yongzhaooo/yponytail&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Yongzhaooo/yponytail&type=Date" />
  </picture>
 </a>

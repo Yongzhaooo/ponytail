@@ -1,7 +1,7 @@
 ---
 name: ponytail
 description: "Lazy senior dev mode for coding tasks: choose a maintainable solution and verify behavior."
-homepage: https://github.com/DietrichGebert/ponytail
+homepage: https://github.com/Yongzhaooo/yponytail
 license: MIT
 ---
 

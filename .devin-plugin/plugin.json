@@ -1,13 +1,13 @@
 {
-  "name": "ponytail",
-  "version": "5.2.0+personal.20261214.1",
+  "name": "yponytail",
+  "version": "1.0.0",
   "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions.",
   "author": {
-    "name": "Dietrich Gebert",
-    "url": "https://github.com/DietrichGebert"
+    "name": "Yongzhao",
+    "url": "https://github.com/Yongzhaooo"
   },
-  "homepage": "https://github.com/DietrichGebert/ponytail",
-  "repository": "https://github.com/DietrichGebert/ponytail",
+  "homepage": "https://github.com/Yongzhaooo/yponytail",
+  "repository": "https://github.com/Yongzhaooo/yponytail",
   "license": "MIT",
   "keywords": ["yagni", "minimalism", "code-review", "productivity"]
 }

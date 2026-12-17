@@ -1,3 +1,5 @@
+> **yponytail** is Yongzhao's personal fork of [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail). The plugin, marketplace and npm package are named `yponytail` (`yponytail@yponytail`, `@yongzhaooo/yponytail`); skills and slash commands keep the names `ponytail`, `ponytail-review`, `/ponytail-*`. Fork notes: [docs/personal-fork.md](docs/personal-fork.md).
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
@@ -16,9 +18,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/DietrichGebert/ponytail?style=flat-square&color=111111&label=stars" alt="Stars">
-  <img src="https://img.shields.io/github/v/release/DietrichGebert/ponytail?style=flat-square&color=111111&label=release" alt="Release">
-  <img src="https://img.shields.io/npm/v/@dietrichgebert/ponytail?style=flat-square&color=111111&label=npm" alt="npm">
+  <img src="https://img.shields.io/github/stars/Yongzhaooo/yponytail?style=flat-square&color=111111&label=stars" alt="Stars">
+  <img src="https://img.shields.io/github/v/release/Yongzhaooo/yponytail?style=flat-square&color=111111&label=release" alt="Release">
+  <img src="https://img.shields.io/npm/v/@yongzhaooo/yponytail?style=flat-square&color=111111&label=npm" alt="npm">
   <img src="https://img.shields.io/badge/works%20with-20%20agents-111111?style=flat-square" alt="Works with 20 agents">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license">
 </p>
@@ -130,17 +132,17 @@ Ponytail is one prompt: [`skills/ponytail/SKILL.md`](skills/ponytail/SKILL.md). 
 **Claude Code**, as two separate prompts:
 
 ```
-/plugin marketplace add DietrichGebert/ponytail
+/plugin marketplace add Yongzhaooo/yponytail
 ```
 ```
-/plugin install ponytail@ponytail
+/plugin install yponytail@yponytail
 ```
 
 **Codex:**
 
 ```bash
-codex plugin marketplace add DietrichGebert/ponytail
-codex plugin add ponytail@ponytail
+codex plugin marketplace add Yongzhaooo/yponytail
+codex plugin add yponytail@yponytail
 ```
 
 Then open `/hooks` in Codex, trust its two lifecycle hooks, and start a new thread.
@@ -151,7 +153,7 @@ That was it. He'd be proud. He won't say it.
 
 Active every session, with a handful of commands (see [Commands](#commands)). `/ponytail ultra` exists for when the codebase has wronged you personally. Startup and mode-change text shows the current mode.
 
-Only install ponytail from `DietrichGebert/ponytail` on GitHub or `@dietrichgebert/ponytail` on npm. It never ships `.exe` or `.dll` files; a copy that does is not mine.
+Only install yponytail from `Yongzhaooo/yponytail` on GitHub or `@yongzhaooo/yponytail` on npm. It never ships `.exe` or `.dll` files; a copy that does is not mine.
 
 ## Commands
 
@@ -200,10 +202,10 @@ You know exactly why.
 
 ## Star History
 
-<a href="https://www.star-history.com/dietrichgebert/ponytail#history">
+<a href="https://www.star-history.com/Yongzhaooo/yponytail#history">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=DietrichGebert/ponytail&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Yongzhaooo/yponytail&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Yongzhaooo/yponytail&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Yongzhaooo/yponytail&type=Date" />
  </picture>
 </a>

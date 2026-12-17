@@ -1,13 +1,13 @@
 {
-  "name": "ponytail",
-  "version": "5.2.0+personal.20261214.1",
+  "name": "yponytail",
+  "version": "1.0.0",
   "description": "Lazy senior dev mode for coding changes: choose a maintainable solution and verify its behavior.",
   "author": {
-    "name": "Dietrich Gebert",
-    "url": "https://github.com/DietrichGebert"
+    "name": "Yongzhao",
+    "url": "https://github.com/Yongzhaooo"
   },
-  "homepage": "https://github.com/DietrichGebert/ponytail",
-  "repository": "https://github.com/DietrichGebert/ponytail",
+  "homepage": "https://github.com/Yongzhaooo/yponytail",
+  "repository": "https://github.com/Yongzhaooo/yponytail",
   "license": "MIT",
   "keywords": ["yagni", "minimalism", "code-review", "productivity"],
   "skills": "./skills/",
@@ -16,10 +16,10 @@
     "displayName": "Ponytail",
     "shortDescription": "Lazy senior developer mode",
     "longDescription": "Prefer YAGNI, the standard library, native platform features, and the smallest correct implementation.",
-    "developerName": "Dietrich Gebert",
+    "developerName": "Yongzhao",
     "category": "Productivity",
     "capabilities": ["Instructions", "Lifecycle hooks"],
-    "websiteURL": "https://github.com/DietrichGebert/ponytail",
+    "websiteURL": "https://github.com/Yongzhaooo/yponytail",
     "defaultPrompt": [
       "Use Ponytail mode for this task.",
       "Review this diff for over-engineering.",

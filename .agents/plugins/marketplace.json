@@ -1,11 +1,11 @@
 {
-  "name": "ponytail",
+  "name": "yponytail",
   "interface": {
     "displayName": "Ponytail"
   },
   "plugins": [
     {
-      "name": "ponytail",
+      "name": "yponytail",
       "source": {
         "source": "local",
         "path": "./"

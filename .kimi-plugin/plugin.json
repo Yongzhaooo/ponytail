@@ -1,11 +1,11 @@
 {
-  "name": "ponytail",
+  "name": "yponytail",
   "description": "Lazy senior dev mode. Forces the simplest, shortest solution that actually works: YAGNI, stdlib first, no unrequested abstractions.",
   "author": {
-    "name": "Dietrich Gebert",
-    "url": "https://github.com/DietrichGebert"
+    "name": "Yongzhao",
+    "url": "https://github.com/Yongzhaooo"
   },
-  "homepage": "https://github.com/DietrichGebert/ponytail",
+  "homepage": "https://github.com/Yongzhaooo/yponytail",
   "license": "MIT",
   "interface": {
     "displayName": "Ponytail",

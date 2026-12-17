@@ -1,14 +1,14 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "ponytail",
+  "name": "yponytail",
   "description": "Lazy senior dev mode for AI agents. The best code is the code you never wrote.",
   "owner": {
-    "name": "Dietrich Gebert",
-    "url": "https://github.com/DietrichGebert"
+    "name": "Yongzhao",
+    "url": "https://github.com/Yongzhaooo"
   },
   "plugins": [
     {
-      "name": "ponytail",
+      "name": "yponytail",
       "description": "Lazy senior dev mode for coding changes: choose a maintainable solution and verify its behavior.",
       "source": "./",
       "category": "productivity"
