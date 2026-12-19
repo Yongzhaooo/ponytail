@@ -1,6 +1,6 @@
 {
   "name": "@yongzhaooo/yponytail",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lazy senior dev mode for AI agents. Choose maintainable designs and verify behavior.",
   "keywords": ["opencode-plugin", "opencode", "ponytail", "pi-package", "pi", "skills", "qoder"],
   "license": "MIT",

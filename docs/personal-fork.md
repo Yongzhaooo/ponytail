@@ -5,7 +5,7 @@ Source: https://github.com/Yongzhaooo/yponytail (branch `personal/v5`)
 Upstream: https://github.com/DietrichGebert/ponytail
 
 Baseline: upstream `2961b52` (v5.2.0), reviewed through `09c434ab73ca43761c5d8b0c5d341926c2fba710`
-plus the v5.4.0 picks below. Personal version: `1.0.0`, numbered independently of upstream.
+plus the v5.4.0 picks below. Personal version: `1.0.1`, numbered independently of upstream.
 The MIT license and upstream author attribution are retained. The previous
 4.9.0-based branch `codex/conditional-simplification` is kept for history.
 
@@ -49,6 +49,8 @@ Cursor; statusline copy that survives plugin updates; the SessionStart
 codebase map (`PONYTAIL_MAP=0` disables it); hook, OpenCode and uninstall fixes.
 
 ## Personal changes
+
+Before designing a new subsystem, the existing hooks now ask the agent to check reuse. For example, check whether a dictation plugin can wait for confirmation even with one result before proposing a new recorder. If it commits immediately, investigate a pre-commit integration point, not just a notification after insertion. A typo fix needs no survey. This changes the shared instructions, not hook permissions or network access.
 
 - Rules govern code changes; ordinary questions, prose and translation do not
   start a coding workflow. The skill description says the same.
